@@ -5,7 +5,7 @@ Let (f(n)) be the largest number of edges per copy guaranteed for a
 pair of edge-disjoint, isomorphic, connected subtrees in an (n)-vertex
 caterpillar. The copies may share vertices. The [previous package](../regs-caterpillar-twins/)
 proves matching order of growth. This supplement formalizes these
-refinements from the [existing preprint](https://github.com/YOUTH368/tempo2/blob/95e90a2e332db7735efac0b1f3927e91efdf8f6f/results/manuscripts/trees/preprint.pdf):
+refinements in the [manuscript](https://github.com/YOUTH368/regs-caterpillar-twins/blob/main/caterpillar-twins.pdf):
 
 - [TreesLimits.lean](TreesLimits.lean): the liminf of
   (f(n)/n^{2/3}) is at least (2^{-2/3}); the limsup is at most
